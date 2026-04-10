@@ -1,17 +1,15 @@
-# pos-system-evolution
-Scalable POS systen evolying from monolith to microservices with cloud architecture
-# 🚀 Proyecto de Evolución – Sistema de Gestión Comercial (POS)
+# Proyecto de Evolución – Sistema de Gestión Comercial (POS)
 
 ---
 
-## 📌 Descripción General
+## Descripción General
 Este proyecto consiste en el desarrollo y evolución de un **Sistema de Gestión Comercial (POS + Administración)** a lo largo de 3 años.
 
 El sistema iniciará como una aplicación monolítica y evolucionará progresivamente hacia una arquitectura de **microservicios desplegada en la nube**, incorporando tecnologías modernas y prácticas reales de ingeniería de software.
 
 ---
 
-## 🎯 Propósito
+## Propósito
 - Construir un sistema completo de negocio desde cero  
 - Evolucionar la arquitectura de monolito a microservicios  
 - Aprender tecnologías modernas del mercado  
@@ -32,9 +30,9 @@ El sistema incluirá los siguientes módulos:
 
 ---
 
-## 🛣️ Plan de Evolución
+## Plan de Evolución
 
-### 🔹 Fase 1 – Monolito (Año 1)
+### Fase 1 – Monolito (Año 1)
 **Estado:** 🟡 En progreso  
 
 - Backend con C# y .NET  
@@ -51,7 +49,7 @@ El sistema incluirá los siguientes módulos:
 
 ---
 
-### 🔹 Fase 2 – API + Cliente (Año 1–2)
+###  Fase 2 – API + Cliente (Año 1–2)
 **Estado:** ⚪ Planeado  
 
 - Separación del backend mediante API REST  
@@ -63,7 +61,7 @@ El sistema incluirá los siguientes módulos:
 
 ---
 
-### 🔹 Fase 3 – Microservicios (Año 2–3)
+###  Fase 3 – Microservicios (Año 2–3)
 **Estado:** ⚪ Planeado  
 
 - Migración a microservicios usando:
@@ -79,7 +77,7 @@ El sistema incluirá los siguientes módulos:
 
 ---
 
-### 🔹 Fase 4 – Contenedores y Cloud (Año 3)
+###  Fase 4 – Contenedores y Cloud (Año 3)
 **Estado:** ⚪ Planeado  
 
 - Uso de Docker  
@@ -93,29 +91,29 @@ El sistema incluirá los siguientes módulos:
 
 ## 🧰 Tecnologías Utilizadas
 
-### 🔹 Backend
+###  Backend
 - C#  
 - .NET  
 - Java  
 
-### 🔹 Frontend
+###  Frontend
 - Flutter  
 
-### 🔹 Arquitectura
+###  Arquitectura
 - Monolito  
 - API REST  
 - Microservicios  
 
-### 🔹 Infraestructura
+###  Infraestructura
 - Docker  
 - AWS  
 
-### 🔹 Base de Datos
+###  Base de Datos
 - MySQL (o similar relacional)  
 
 ---
 
-## 🏗️ Evolución de la Arquitectura
+##  Evolución de la Arquitectura
 
 | Fase | Arquitectura | Tecnologías |
 |------|-------------|------------|
@@ -126,7 +124,7 @@ El sistema incluirá los siguientes módulos:
 
 ---
 
-## 📈 Objetivos de Aprendizaje
+##  Objetivos de Aprendizaje
 - Diseñar sistemas escalables  
 - Aplicar arquitectura limpia  
 - Implementar microservicios  
@@ -145,7 +143,7 @@ El sistema incluirá los siguientes módulos:
 
 ---
 
-## 🔄 Registro de Evolución
+##  Registro de Evolución
 
 ### 🗓️ 2026
 - Creación del repositorio  
@@ -156,10 +154,10 @@ El sistema incluirá los siguientes módulos:
 
 ---
 
-## 🤝 Contribuciones
+## Contribuciones
 Proyecto personal enfocado en aprendizaje. Feedback es bienvenido.
 
 ---
 
-## ⭐ Visión Final
+## Visión Final
 Construir un sistema completo de gestión comercial, escalable y desplegado en la nube, aplicando prácticas reales de desarrollo profesional y arquitectura moderna.
